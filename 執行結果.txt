@@ -1,0 +1,69 @@
+請輸入完整學號：D1446758
+學號： D1446758
+學號末三碼： 758 資料參數 S： 758
+[ ]
+# 測試一的原始資料：依固定公式建立；測試二只調整題目測試表指定的項目。
+N = 100 + S
+CPA_LIMIT = 80 + S
+CTR_MIN = 0.02
+ads = [
+    {"id": f"{student_id}-A", "impressions": 0,       "clicks": 0,     "spend": 0,                 "orders": 0},
+    {"id": f"{student_id}-B", "impressions": 100*N,   "clicks": 2*N,   "spend": CPA_LIMIT,         "orders": 0},
+    {"id": f"{student_id}-C", "impressions": 100*N,   "clicks": 2*N,   "spend": 2*CPA_LIMIT,       "orders": 2},
+    {"id": f"{student_id}-D", "impressions": 100*N,   "clicks": N*(1+S%2), "spend": CPA_LIMIT,                    "orders": 2},
+    {"id": f"{student_id}-E", "i
+門檻 0.02 838
+{'id': 'D1446758-A', 'impressions': 0, 'clicks': 0, 'spend': 0, 'orders': 0}
+{'id': 'D1446758-B', 'impressions': 85800, 'clicks': 1716, 'spend': 838, 'orders': 0}
+{'id': 'D1446758-C', 'impressions': 85800, 'clicks': 1716, 'spend': 1676, 'orders': 2}
+{'id': 'D1446758-D', 'impressions': 85800, 'clicks': 858, 'spend': 838, 'orders': 2}
+{'id': 'D1446758-E', 'impressions': 85800, 'clicks': 2574, 'spend': 1678, 'orders': 2}
+學號 D1446758 測試一 CTR門檻 0.02 CPA門檻 838
+D1446758-A 0.0 換素材
+D1446758-B 0.02 改落地頁
+D1446758-C 0.02 加碼
+D1446758-D 0.01 加碼
+D1446758-E 0.03 改落地頁
+學號 D1446758 測試二 CTR門檻 0.025 CPA門檻 838
+
+請輸入完整學號：D1446758
+學號： D1446758
+學號末三碼： 758 資料參數 S： 758
+[2]
+0 秒
+# 測試一的原始資料：依固定公式建立；測試二只調整題目測試表指定的項目。
+BUDGET = 100 + S
+MAX_SENDS = 3
+candidates = [
+    {"id": f"{student_id}-A", "cost": BUDGET//2,          "unsubscribed": False},
+    {"id": f"{student_id}-A", "cost": BUDGET//2,          "unsubscribed": False},
+    {"id": f"{student_id}-B", "cost": 1,                  "unsubscribed": True},
+    {"id": f"{student_id}-C", "cost": BUDGET+1,           "unsubscribed": False},
+    {"id": f"{student_id}-D", "cost": BUDGET-BUDGET//2,   "unsubscribed": False},
+    {"id": f"{student_id}-E", "cost": 0,                  "unsubscribed": False},
+
+預算 858 人數上限 3
+1 {'id': 'D1446758-A', 'cost': 429, 'unsubscribed': False}
+2 {'id': 'D1446758-A', 'cost': 429, 'unsubscribed': False}
+3 {'id': 'D1446758-B', 'cost': 1, 'unsubscribed': True}
+4 {'id': 'D1446758-C', 'cost': 859, 'unsubscribed': False}
+5 {'id': 'D1446758-D', 'cost': 429, 'unsubscribed': False}
+6 {'id': 'D1446758-E', 'cost': 0, 'unsubscribed': False}
+7 {'id': 'D1446758-F', 'cost': 1, 'unsubscribed': False}
+8 {'id': 'D1446758-G', 'cost': 0, 'unsubscribed': False}
+學號 D1446758 測試一 預算 858 人數上限 3
+學號 D1446758 測試二 預算 858 人數上限 4
+請輸入完整學號：D1446758
+學號： D1446758
+學號末三碼： 758 資料參數 S： 758
+{'id': 'D1446758-R1', 'visits': 798, 'raw_orders': '6'}
+{'id': 'D1446758-R2', 'visits': 778, 'raw_orders': '0'}
+{'id': 'D1446758-R3', 'visits': 788, 'raw_orders': ''}
+{'id': 'D1446758-R4', 'visits': 768, 'raw_orders': None}
+{'id': 'D1446758-R5', 'visits': 768, 'raw_orders': '-1'}
+{'id': 'D1446758-R6', 'visits': 2, 'raw_orders': '3'}
+{'id': 'D1446758-R7', 'visits': 0, 'raw_orders': '0'}
+{'id': 'D1446758-R8', 'visits': 768, 'raw_orders': '2.5'}
+{'id': 'D1446758-R9', 'visits': 768, 'raw_orders': '2'}
+學號 D1446758 測試一 R6設定 {'id': 'D1446758-R6', 'visits': 2, 'raw_orders': '3'}
+學號 D1446758 測試二 R6設定 {'id': 'D1446758-R6', 'visits': 3, 'raw_orders': '3'}
